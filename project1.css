@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css2?family=Changa:wght@200..800&family=Playwrite+IE:wght@100..400&display=swap');
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #e7e7e7;
+}
+*{
+    font-family: changa;
+}
+.container{
+    background-color: white;
+    border: solid 3px #9CB080;
+    border-radius: 10px;
+    padding: 0px 40px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 2px 5px 1px rgb(144, 144, 144);
+    animation-iteration-count: infinite;
+    animation-name: div;
+    animation-duration: 1s;
+    animation-direction: alternate;
+
+}
+h3{
+    background-color: #618764;
+    border-radius: 8px;
+    padding: 5px 10px;
+    color: white;
+    animation-iteration-count: infinite;
+    animation-name: title;
+    animation-duration: 1s;
+    animation-direction: alternate;
+}
+h6{
+    width: fit-content;
+    margin-top: 5px;
+    margin-bottom: 3px;
+    padding-left: 5px;
+    background-image: linear-gradient(to right, #428475, white);
+}
+input{
+    border: none;
+    outline: none;
+    border-bottom: 1px solid;
+    margin-bottom: 20px;
+}
+button{
+    margin-bottom: 50px;
+    border: none ;
+    color: white;
+    border-radius: 5px;
+    font-size: 15px;
+    font-weight: bold;
+    background-color: #273338;
+    transition: 0.8
+ 
+;
+    
+}
+button:active{
+    scale: 0.9;
+}
+button:hover{
+    box-shadow: 0px 0px 3px 2px black;
+}
+
+@keyframes title{
+    from{
+        scale: 1;
+        
+    }
+    to{
+        scale:0.8;
+    }
+}
+@keyframes div{
+    from{
+        translate: 0 0;
+        scale: 1;
+
+    }
+    to{
+        translate: 0px 50px;
+        scale: 0.8;
+    }
+}
